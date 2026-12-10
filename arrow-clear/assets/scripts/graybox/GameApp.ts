@@ -5,7 +5,7 @@ import { generateLevel } from '../core/LevelGenerator';
 import { TouchFlow } from '../core/TouchFlow';
 import { Level } from '../core/Types';
 import { BoardView } from './BoardView';
-import { BAD, GOOD, INK, LOCKED, WHITE, makeButton, makeCard, makeLabel, makeNode } from './UiKit';
+import { BAD, GOOD, INK, LOCKED, PAPER, WHITE, makeButton, makeCard, makeLabel, makeNode } from './UiKit';
 
 const { ccclass } = _decorator;
 
@@ -45,6 +45,7 @@ export class GameApp extends Component {
     this.width = size.width;
     this.height = size.height;
     this.scale = Math.min(size.width, size.height) / 750;
+    this.buildBackground();
     this.buildHud();
     this.startLevel(this.levelId);
   }
@@ -195,6 +196,14 @@ export class GameApp extends Component {
   }
 
   // ---------- 界面 ----------
+
+  /** 场景里相机的清屏色是黑色，而文字是深色，所以先铺一层纸张底色 */
+  private buildBackground(): void {
+    const g = makeNode('Background', this.node, this.width, this.height).addComponent(Graphics);
+    g.fillColor = PAPER;
+    g.rect(-this.width / 2, -this.height / 2, this.width, this.height);
+    g.fill();
+  }
 
   private buildHud(): void {
     const w = this.width;
