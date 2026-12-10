@@ -1,0 +1,11 @@
+# Cocos Creator 生成目录
+library/
+temp/
+local/
+profiles/
+native/
+build/
+
+# 依赖与测试产物
+node_modules/
+tests/out/

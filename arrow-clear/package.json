@@ -1,0 +1,18 @@
+{
+  "name": "arrow-clear",
+  "uuid": "fbe4f9a3-e124-49de-b29f-81a7cb64b40f",
+  "creator": {
+    "version": "3.8.6"
+  },
+  "description": "一箭清场（暂定名）：微信小游戏，箭头解谜，纯单机",
+  "author": "",
+  "main": "",
+  "scripts": {
+    "test": "tsc -p tests/tsconfig.json && node --test \"tests/out/tests/src/**/*.test.js\"",
+    "report": "tsc -p tests/tsconfig.json && node tests/out/tests/tools/report.js"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^5.4.5"
+  }
+}

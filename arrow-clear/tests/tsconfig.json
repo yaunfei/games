@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "module": "commonjs",
+    "rootDir": "..",
+    "outDir": "./out",
+    "strict": true,
+    "esModuleInterop": true,
+    "lib": [
+      "ES2017"
+    ],
+    "types": [
+      "node"
+    ],
+    "noEmit": false
+  },
+  "include": [
+    "./src/**/*.ts",
+    "./tools/**/*.ts",
+    "../assets/scripts/core/**/*.ts",
+    "../assets/scripts/config/**/*.ts"
+  ]
+}
